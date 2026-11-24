@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FractalGUI/FractalGUI.csproj" />
+  <Project Path="FractalLibrary/FractalLibrary.csproj" />
+</Solution>
